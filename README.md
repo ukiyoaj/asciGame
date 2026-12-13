@@ -3,11 +3,13 @@
 Un petit monde ouvert de nuit, entièrement dessiné en caractères ASCII, jouable dans le navigateur.
 Un ronin au chapeau de paille explore un village, un lac, un sanctuaire et des forêts, et affronte des bandits, des brutes et un boss, l'Oni des marais.
 
+**[Jouer en ligne](https://ukiyoaj.github.io/asciGame/)**
+
+![Le village de Kirihama](apercu.jpg)
+
 ## Lancer le jeu
 
-Aucune installation : ouvre `index.html` dans un navigateur (Chrome, Firefox, Edge, Safari).
-
-Pour le publier en ligne avec GitHub Pages : *Settings → Pages → Deploy from a branch*, puis choisis la branche `main` et le dossier `/ (root)`.
+Aucune installation : joue directement [en ligne](https://ukiyoaj.github.io/asciGame/), ou ouvre `index.html` dans un navigateur (Chrome, Firefox, Edge, Safari).
 
 ## Commandes
 
@@ -38,3 +40,7 @@ Pour le publier en ligne avec GitHub Pages : *Settings → Pages → Deploy from
 - Le monde est généré de façon procédurale (bruit de valeur et graine fixe), puis rendu à chaque image dans une grille de caractères.
 - Chaque case calcule sa lumière (lune, lanternes, fenêtres), choisit un caractère selon sa luminosité et sa matière, puis l'ensemble est dessiné sur un `<canvas>` à partir d'un atlas de glyphes.
 - Les sons sont synthétisés avec la Web Audio API.
+
+## Auteur
+
+Amine Jebali, [ukiyoaj.github.io](https://ukiyoaj.github.io)
